@@ -1,33 +1,32 @@
-//////Note from specification////////////////////////////////
-Stage 1:
-This stage of the app's development will be worth 20% of the module marks. You are required to:
-• Describe in some detail what your mobile application will be, including screen mock-ups, storyboards
-or other means of describing game-play and scoring
-• Select and describe the platform that your app will run on and the technologies that will be used to
-develop the application (e.g. Android/ADK, iPhone/iOS development kit, Mobile Web App/HTML5)
-• Indicate which of the mandatory features listed on page 1 will be incorporated in your app
-• A short schedule, either as a sequence of milestones or a Gantt chart, indicating how you expect the
-application development schedule to progress (with a final target date of submission in week 12).
-Note that as this assessment is worth only 20%, it is not to be technically over-detailed. This stage is more
-for you to articulate what you intend to create as a project, and to make you think about how you will
-accomplish it – also so that I can provide feedback that may save you from under or over-developing your
-project. The documentation for this stage should be no more than four pages, including headings, diagrams
-etc. In most cases, a clear storyboard of the app shown expected screen appearances will be more useful.
-Marking: Marks for this stage will be based on how complete, realistic and achievable the game
-specification you provide is, and whether this specification is realistic enough to lead to a working game
-app. Up to 5 marks are available for each of the categories listed above to give a mark out of 20.
+Game Overview
 
-Submit your stage 1 app and documentation via the Moodle link in Week 8 – the deadline is 25th March at
-4:30pm. Submit design documentation (preferably in Word format or PDF). This should include a summary
-of your collaboration in the early weeks of the project (from now till the end of week 8). The Banner ID of
-both participants should appear the document, with an indication of who did what work. Submit this ONCE
-(not once per participant). Your documentation should include the URLs I will need to review your working
-progress – the addresses of your entries in the collaboration site and the URL of your BitBucket or GitHub
-repository.
-If you for some reason have to work as an individual, you will still be required to provide an indication of
-progress in an online format – a blog would probably be most useful in that instance.
-///////////////////////////////////////////
+For this module, I will be developing a match 3 game in 2.5D, similar to such games as Candy Crush Saga and Farm Hero Saga. The player would be able to traverse through different levels of various board sizes and shapes. The board will be split up into rows and columns with one object in each space. The layer will be able to match 3 or more objects that are together either horizontally or vertically. My aim would be to also attempt to open the game’s progression, to have similar RPG game mechanics such as Puzzle Quest & Puzzle Dragons. I intend to do this by using a simple battle scene where the player can only attack by the amount of objects they were able to match. However this will be determined depending on time constraints, so in attempt to not over-exhaust my time, I aim to keep the battle scene simple.
 
+Target Audience
 
-Introduction
+I aim to develop the game for an age group of 7 plus and for those who enjoy a combination of puzzle casual based games and RPG type games.
 
+Target Platform
+
+For initial development, the aim will be to produce the game that could be playable on a web browser either on PC or on mobile.
+
+Code Framework
+
+The game will be developed in Javascript. However, for the purpose to keep the game as less time consuming and as simple as possible, the game will be made using Webstorm with possibly using the Phazer framework. I hope to maybe look into the possible use of implementing WebGL shaders. However, this is depending on time constraints.
+
+Project Management
+
+Currently I have decided to do this as a sole project as my other colleagues have already paired off. So not only would I be doing all of the programming but I aim to also reduce the amount of artwork by outsourcing from free resource websites. Some artwork will be done by myself with the use of Adobe Photoshop. My main milestones over the next 5 weeks:
+
+By 1st April – Have initial scene & navigation setup. Final design decisions will be finalised and scene layout will be fully designed to be ready for implementation.
+
+By 8th April – Using placeholder art for now, initial game mechanics for the match 3 board will be started. Also work on some art to be used, either by hand or outsourced.
+
+By 15th April – Implement basic battle scene and show that the amount of objects matched will be affecting how the player attacks. More artwork will be done as necessary and put in place. The core game mechanics will be implemented and worked on.
+
+By 22nd April – Hoping to use this week to fix the majority of bug fixing and as well as implement any advancements within the game mechanics and code structure. Finishing off any artwork required for the game.
+
+By 29th April – Game would be finished with majority of bugs fixed. Documentation will be written up and game prototype will be submitted for deadline.
+
+Since this will be a sole project, the game’s progress will be recorded via the online GitHub repository as it also has inbuilt Wiki, so I can easily show my progress using a simple blog page. This repository can be accessed by:
+https://github.com/viscountess/B00256311_Mobile_GameDev_Project
