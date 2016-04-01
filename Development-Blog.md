@@ -1,0 +1,1 @@
+This page will be for my development blog for logging my game progress.
